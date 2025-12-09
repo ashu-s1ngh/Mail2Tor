@@ -1,0 +1,6 @@
+requests
+requests[socks]
+PySocks
+selenium
+pyyaml
+
